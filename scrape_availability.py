@@ -50,6 +50,12 @@ PRODUCTS = {
             {"shop": "hype-smoke", "url": "https://hype-smoke.store/tproduct/229770717344-liquid-oxva"},
         ],
     },
+    "merry_mi_liquid": {
+    "name": "Liquid Merry Mi 30ml",
+    "sources": [
+        {"shop": "hype-smoke", "url": "https://hype-smoke.store/tproduct/437084540914-liquid-merry-mi"},
+    ],
+},
     # Devices / Cartridges / Disposables
     "oxva_xlim_go2": {
         "name": "OXVA XLIM GO 2",
