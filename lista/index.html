@@ -53,10 +53,22 @@
     .tag.gotowka { background: rgba(61,214,140,.15); color: var(--ok); }
     .tag.przelew { background: rgba(255,107,157,.15); color: var(--pink-soft); }
     .order-card { border: 1px solid var(--border); border-radius: 12px; padding: 0.9rem; margin-bottom: 0.7rem; background: #0f0f16; position: relative; }
-    .order-card h4 { font-size: 0.95rem; margin-bottom: 0.35rem; }
+    .order-card h4 { font-size: 0.95rem; margin-bottom: 0.35rem; padding-right: 3.5rem; }
     .summary-box { background: #0f0f16; border: 1px solid var(--border); border-radius: 12px; padding: 1rem; margin-top: 1rem; font-size: 0.85rem; line-height: 1.5; }
     .summary-box h3 { margin-bottom: 0.6rem; color: var(--pink-soft); }
-    .del-btn { position: absolute; top: 0.6rem; right: 0.6rem; background: #ff6b6b; color: white; border: none; border-radius: 6px; padding: 0.25rem 0.5rem; font-size: 0.7rem; cursor: pointer; }
+    .del-btn {
+      position: absolute;
+      top: 0.55rem;
+      right: 0.55rem;
+      width: auto !important;
+      margin: 0 !important;
+      padding: 0.3rem 0.6rem !important;
+      font-size: 0.72rem !important;
+      background: #ff6b6b !important;
+      color: white !important;
+      border-radius: 6px;
+      border: none;
+    }
   </style>
 </head>
 <body>
@@ -190,7 +202,6 @@ function classifyAndCount(orders) {
 
       const low = line.toLowerCase();
 
-      // Jednorazówki (Merry Mi tylko jeśli NIE jest liquidem)
       if (/hyperbar|uwin|tornado|elf bar|maskking/.test(low) || 
           (/merry mi/.test(low) && !/liquid|30ml/.test(low))) {
         disposables += qty;
