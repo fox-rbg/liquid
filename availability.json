@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:43:20.901410+00:00",
+  "updated_at": "2026-12-01T17:25:46.410339+00:00",
   "products": {
     "fumot": {
       "name": "Liquid Fumot 30ml 20mg",
@@ -287,12 +287,6 @@
           ]
         },
         {
-          "name": "Blueberry Watermelon",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Cherry cola",
           "shops": [
             "hype-smoke"
@@ -318,42 +312,6 @@
         },
         {
           "name": "Dragon fruit banana cherry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Lava Fire",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Peach mango watermelon",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Pineapple passion fruit lime",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Pomegranate Lemonade",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Purple candy",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Strawberry ice",
           "shops": [
             "hype-smoke"
           ]
@@ -404,15 +362,8 @@
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Blueberry Watermelon",
           "Cherry cola",
           "Dragon fruit banana cherry",
-          "Lava Fire",
-          "Peach mango watermelon",
-          "Pineapple passion fruit lime",
-          "Pomegranate Lemonade",
-          "Purple candy",
-          "Strawberry ice",
           "Strawberry ice cream",
           "Strawberry watermelon",
           "Watermelon Bubble Gum",
@@ -1519,49 +1470,7 @@
       ],
       "available": [
         {
-          "name": "Banana Taffy Freeze",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Cheesecake",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Frozen Pina Colada",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Mexico Mango",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Omg B Burst",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Triple Cherry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "White Gummy Ice",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Zesty Grapefruit",
           "shops": [
             "hype-smoke"
           ]
@@ -1570,14 +1479,7 @@
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Banana Taffy Freeze",
-          "Mexico Mango",
-          "Frozen Pina Colada",
-          "White Gummy Ice",
-          "Omg B Burst",
-          "Cheesecake",
-          "Triple Cherry",
-          "Zesty Grapefruit"
+          "Cheesecake"
         ]
       }
     },
@@ -1928,12 +1830,19 @@
           "shops": [
             "hype-smoke"
           ]
+        },
+        {
+          "name": "Maui punch",
+          "shops": [
+            "hype-smoke"
+          ]
         }
       ],
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Matcha creeme"
+          "Matcha creeme",
+          "Maui punch"
         ]
       }
     }
