@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:27:40.357619+00:00",
+  "updated_at": "2026-12-04T14:27:17.852631+00:00",
   "products": {
     "fumot": {
       "name": "Liquid Fumot 30ml 20mg",
@@ -311,12 +311,6 @@
           ]
         },
         {
-          "name": "Dragon fruit banana cherry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Strawberry ice cream",
           "shops": [
             "hype-smoke"
@@ -363,7 +357,6 @@
       "by_shop": {
         "hype-smoke": [
           "Cherry cola",
-          "Dragon fruit banana cherry",
           "Strawberry ice cream",
           "Strawberry watermelon",
           "Watermelon Bubble Gum",
@@ -782,49 +775,13 @@
       ],
       "available": [
         {
-          "name": "Cherry Cola",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Cherry Ice",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Coconut Candy",
           "shops": [
             "hype-smoke"
           ]
         },
         {
-          "name": "Dragon Fruit Banana Cherry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Jasmine Raspberry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Lemon Lime",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Pistachio Cream",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Spearmint",
           "shops": [
             "hype-smoke"
           ]
@@ -845,14 +802,8 @@
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Cherry Cola",
-          "Cherry Ice",
           "Coconut Candy",
-          "Dragon Fruit Banana Cherry",
-          "Jasmine Raspberry",
-          "Lemon Lime",
           "Pistachio Cream",
-          "Spearmint",
           "Strawberry Banana",
           "Watermelon Cherry"
         ]
@@ -891,12 +842,6 @@
       ],
       "available": [
         {
-          "name": "Aloe BlackcurrantAloe Blackcurrant",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Black Dragon Ice",
           "shops": [
             "hype-smoke"
@@ -910,12 +855,6 @@
         },
         {
           "name": "Cherry Pomegranate Cranberry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Crazy Blueberry",
           "shops": [
             "hype-smoke"
           ]
@@ -940,18 +879,6 @@
         },
         {
           "name": "Fizzy Cherry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Forest Berries",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Frozen Grape",
           "shops": [
             "hype-smoke"
           ]
@@ -999,12 +926,6 @@
           ]
         },
         {
-          "name": "Lemon Mojito",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Lush Ice",
           "shops": [
             "hype-smoke"
@@ -1018,12 +939,6 @@
         },
         {
           "name": "Orange Dragon",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Peach Lemonade",
           "shops": [
             "hype-smoke"
           ]
@@ -1068,12 +983,8 @@
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Lemon Mojito",
           "Prime Strawberry",
           "Kiwi Passion Fruit Guava",
-          "Crazy Blueberry",
-          "Aloe BlackcurrantAloe Blackcurrant",
-          "Peach Lemonade",
           "Strawberry Raspberry Cherry Ice",
           "Red Energy Ice",
           "Dragon Fruit Ice",
@@ -1084,8 +995,6 @@
           "Grapefruit Refresher",
           "Iced Peach Melon",
           "Grape Berry",
-          "Frozen Grape",
-          "Forest Berries",
           "Fizzy Cherry",
           "Orange Dragon",
           "Jager Red Energy",
