@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:27:17.852631+00:00",
+  "updated_at": "2026-12-07T18:40:23.025539+00:00",
   "products": {
     "fumot": {
       "name": "Liquid Fumot 30ml 20mg",
@@ -94,12 +94,6 @@
           ]
         },
         {
-          "name": "Energy Drink",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Grape",
           "shops": [
             "hype-smoke"
@@ -124,12 +118,6 @@
           ]
         },
         {
-          "name": "Ice mojito mint",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Lemon grapefruit",
           "shops": [
             "hype-smoke"
@@ -137,12 +125,6 @@
         },
         {
           "name": "Lemon Mint",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Peach Blueberry Ice",
           "shops": [
             "hype-smoke"
           ]
@@ -222,7 +204,6 @@
           "Black grape mint",
           "Blueberry raspberry",
           "Grape Raspberry Black Plum",
-          "Ice mojito mint",
           "Lemon grapefruit",
           "Pineapple coconut",
           "Strawberry watermelon",
@@ -235,10 +216,8 @@
           "Berry Cherry Cocktail",
           "Strawberry Lime",
           "Gummy Bear",
-          "Energy Drink",
           "Skittles Candy",
           "Turbo mint",
-          "Peach Blueberry Ice",
           "Blueberry Pomegranate",
           "Sweet Orange Grapefruit",
           "Apple Grape Blueberry",
@@ -287,18 +266,6 @@
           ]
         },
         {
-          "name": "Cherry cola",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Cherry lemon peach",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Cherry Vanilla cream",
           "shops": [
             "hype-smoke"
@@ -312,12 +279,6 @@
         },
         {
           "name": "Strawberry ice cream",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Strawberry watermelon",
           "shops": [
             "hype-smoke"
           ]
@@ -356,14 +317,11 @@
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Cherry cola",
           "Strawberry ice cream",
-          "Strawberry watermelon",
           "Watermelon Bubble Gum",
           "Watermelon ice",
           "Cherry Vanilla cream",
           "White Peach Jasmine",
-          "Cherry lemon peach",
           "Watermelon Plum",
           "Blue catton candy",
           "Cola Gummies",
@@ -448,12 +406,6 @@
         },
         {
           "name": "Bluebery rose mint",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Bluebery sour raspberry",
           "shops": [
             "hype-smoke"
           ]
@@ -717,7 +669,6 @@
           "Blueberry",
           "Bluebery raspberry pomergranate",
           "Bluebery rose mint",
-          "Bluebery sour raspberry",
           "Cherry",
           "Cherry cola",
           "Cherry lemon peach",
@@ -819,7 +770,13 @@
       ],
       "available": [
         {
-          "name": "Strawberry banana",
+          "name": "Sour pineapple ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "VMT",
           "shops": [
             "hype-smoke"
           ]
@@ -828,7 +785,8 @@
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Strawberry banana"
+          "Sour pineapple ice",
+          "VMT"
         ]
       }
     },
@@ -841,12 +799,6 @@
         }
       ],
       "available": [
-        {
-          "name": "Black Dragon Ice",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
         {
           "name": "Black mint",
           "shops": [
@@ -866,25 +818,7 @@
           ]
         },
         {
-          "name": "Dragon Fruit Ice",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Fanta",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Fizzy Cherry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Grape Berry",
           "shops": [
             "hype-smoke"
           ]
@@ -902,12 +836,6 @@
           ]
         },
         {
-          "name": "Green Apple",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Iced Peach Melon",
           "shops": [
             "hype-smoke"
@@ -915,12 +843,6 @@
         },
         {
           "name": "Jager Red Energy",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Kiwi Passion Fruit Guava",
           "shops": [
             "hype-smoke"
           ]
@@ -962,19 +884,7 @@
           ]
         },
         {
-          "name": "Strawberry Raspberry Cherry Ice",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Strawmelon Ice",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Tropical Citrus Fizz",
           "shops": [
             "hype-smoke"
           ]
@@ -984,23 +894,15 @@
       "by_shop": {
         "hype-smoke": [
           "Prime Strawberry",
-          "Kiwi Passion Fruit Guava",
-          "Strawberry Raspberry Cherry Ice",
           "Red Energy Ice",
-          "Dragon Fruit Ice",
-          "Green Apple",
           "Black mint",
-          "Tropical Citrus Fizz",
-          "Fanta",
           "Grapefruit Refresher",
           "Iced Peach Melon",
-          "Grape Berry",
           "Fizzy Cherry",
           "Orange Dragon",
           "Jager Red Energy",
           "Miami Mint",
           "Grape Mint",
-          "Black Dragon Ice",
           "Cherry Pomegranate Cranberry",
           "Sour Cherry Candy",
           "Strawmelon Ice",
@@ -1197,19 +1099,12 @@
           "shops": [
             "hype-smoke"
           ]
-        },
-        {
-          "name": "0,8",
-          "shops": [
-            "hype-smoke"
-          ]
         }
       ],
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "0,4",
-          "0,8"
+          "0,4"
         ]
       }
     },
