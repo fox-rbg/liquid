@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:04:37.034350+00:00",
+  "updated_at": "2026-12-13T21:01:04.644824+00:00",
   "products": {
     "fumot": {
       "name": "Liquid Fumot 30ml 20mg",
@@ -253,12 +253,6 @@
       ],
       "available": [
         {
-          "name": "Blue catton candy",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Cherry Vanilla cream",
           "shops": [
             "hype-smoke"
@@ -266,12 +260,6 @@
         },
         {
           "name": "Cola Gummies",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Strawberry ice cream",
           "shops": [
             "hype-smoke"
           ]
@@ -293,23 +281,14 @@
           "shops": [
             "hype-smoke"
           ]
-        },
-        {
-          "name": "White Peach Jasmine",
-          "shops": [
-            "hype-smoke"
-          ]
         }
       ],
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Strawberry ice cream",
           "Watermelon Bubble Gum",
           "Cherry Vanilla cream",
-          "White Peach Jasmine",
           "Watermelon Plum",
-          "Blue catton candy",
           "Cola Gummies",
           "Vanilla Cream Tabacco"
         ]
@@ -397,6 +376,12 @@
           ]
         },
         {
+          "name": "Bluebery sour raspberry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Cherry",
           "shops": [
             "hype-smoke"
@@ -446,6 +431,12 @@
         },
         {
           "name": "Fizzy Cherry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Grape",
           "shops": [
             "hype-smoke"
           ]
@@ -649,6 +640,7 @@
           "Blueberry",
           "Bluebery raspberry pomergranate",
           "Bluebery rose mint",
+          "Bluebery sour raspberry",
           "Cherry",
           "Cherry cola",
           "Cherry lemon peach",
@@ -656,6 +648,7 @@
           "Cool mint",
           "Elf jack",
           "Elfbull ice",
+          "Grape",
           "Grape cherry",
           "Green grape rose",
           "Jasmine raspberry",
@@ -770,7 +763,31 @@
       ],
       "available": [
         {
+          "name": "Aloe BlackcurrantAloe Blackcurrant",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Black Dragon Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Black mint",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Blueberry Mint",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Blueberry Watermelon",
           "shops": [
             "hype-smoke"
           ]
@@ -782,7 +799,25 @@
           ]
         },
         {
+          "name": "Crazy Blueberry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Desert Candy",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Dragon Fruit Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Fanta",
           "shops": [
             "hype-smoke"
           ]
@@ -794,13 +829,43 @@
           ]
         },
         {
+          "name": "Forest Berries",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Frozen Grape",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Grape Berry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Grape Mint",
           "shops": [
             "hype-smoke"
           ]
         },
         {
+          "name": "Grape Raspberry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Grapefruit Refresher",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Green Apple",
           "shops": [
             "hype-smoke"
           ]
@@ -818,6 +883,24 @@
           ]
         },
         {
+          "name": "Kiwi Passion Fruit Guava",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Lemon Lime",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Lemon Mojito",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Lush Ice",
           "shops": [
             "hype-smoke"
@@ -830,7 +913,19 @@
           ]
         },
         {
+          "name": "Mixed Berries",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Orange Dragon",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Peach Lemonade",
           "shops": [
             "hype-smoke"
           ]
@@ -842,7 +937,25 @@
           ]
         },
         {
+          "name": "Red Energy Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Sour Cherry Candy",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Strawberry Kiwi",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Strawberry Raspberry Cherry Ice",
           "shops": [
             "hype-smoke"
           ]
@@ -852,25 +965,66 @@
           "shops": [
             "hype-smoke"
           ]
+        },
+        {
+          "name": "Tropical Citrus Fizz",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "White Peach Berries",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "White Peach Oolong Tea",
+          "shops": [
+            "hype-smoke"
+          ]
         }
       ],
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
+          "Lemon Mojito",
           "Prime Strawberry",
+          "Kiwi Passion Fruit Guava",
+          "Crazy Blueberry",
+          "Aloe BlackcurrantAloe Blackcurrant",
+          "Peach Lemonade",
+          "Strawberry Raspberry Cherry Ice",
+          "Mixed Berries",
+          "Red Energy Ice",
+          "Dragon Fruit Ice",
+          "Green Apple",
           "Black mint",
+          "Tropical Citrus Fizz",
+          "Fanta",
           "Grapefruit Refresher",
           "Iced Peach Melon",
+          "Grape Berry",
+          "Frozen Grape",
+          "Forest Berries",
           "Fizzy Cherry",
           "Orange Dragon",
           "Jager Red Energy",
           "Miami Mint",
           "Grape Mint",
+          "Black Dragon Ice",
           "Cherry Pomegranate Cranberry",
           "Sour Cherry Candy",
           "Strawmelon Ice",
           "Lush Ice",
-          "Desert Candy"
+          "Desert Candy",
+          "Blueberry Watermelon",
+          "White Peach Berries",
+          "Grape Raspberry",
+          "Blueberry Mint",
+          "Strawberry Kiwi",
+          "White Peach Oolong Tea",
+          "Lemon Lime"
         ]
       }
     },
@@ -883,12 +1037,6 @@
         }
       ],
       "available": [
-        {
-          "name": "Black Shadow",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
         {
           "name": "Blue Ripple",
           "shops": [
@@ -926,7 +1074,6 @@
           "Metal Silver",
           "Light Brown Shadow",
           "Metal Blue",
-          "Black Shadow",
           "Green Ripple",
           "Blue Ripple"
         ]
@@ -978,12 +1125,6 @@
         }
       ],
       "available": [
-        {
-          "name": "Black",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
         {
           "name": "Flowing Blue",
           "shops": [
@@ -1040,7 +1181,6 @@
           "Rose Red",
           "Purple",
           "Titanium silver",
-          "Black",
           "Flowing Blue",
           "Flowing Green",
           "Flowing Pink",
@@ -1058,7 +1198,7 @@
       ],
       "available": [
         {
-          "name": "0,4",
+          "name": "CARTRIDGE XROS 3 ML",
           "shops": [
             "hype-smoke"
           ]
@@ -1066,9 +1206,7 @@
       ],
       "unavailable": [],
       "by_shop": {
-        "hype-smoke": [
-          "0,4"
-        ]
+        "hype-smoke": []
       }
     },
     "elfbar_d3_25000": {
@@ -1237,7 +1375,127 @@
       ],
       "available": [
         {
+          "name": "Alaska Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Banana Taffy Freeze",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Black Ice Dragonfruit",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Blue Razz Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Cheesecake",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Frozen Pina Colada",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Fruity Cool Strawberry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Grape Slush",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Juicy Peach Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Mexico Mango",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Miami Mint",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Omg B Burst",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Sour Apple Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Sour Triple Berry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Strawberry B-Burst",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Strawberry Watermelon",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Triple Cherry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Watermelon Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "White Gummy Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Wild Cherry Slush",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Zesty Grapefruit",
           "shops": [
             "hype-smoke"
           ]
@@ -1246,7 +1504,27 @@
       "unavailable": [],
       "by_shop": {
         "hype-smoke": [
-          "Cheesecake"
+          "Miami Mint",
+          "Strawberry B-Burst",
+          "Banana Taffy Freeze",
+          "Wild Cherry Slush",
+          "Mexico Mango",
+          "Frozen Pina Colada",
+          "White Gummy Ice",
+          "Watermelon Ice",
+          "Juicy Peach Ice",
+          "Grape Slush",
+          "Blue Razz Ice",
+          "Sour Apple Ice",
+          "Strawberry Watermelon",
+          "Omg B Burst",
+          "Fruity Cool Strawberry",
+          "Alaska Ice",
+          "Cheesecake",
+          "Sour Triple Berry",
+          "Triple Cherry",
+          "Black Ice Dragonfruit",
+          "Zesty Grapefruit"
         ]
       }
     },
@@ -1259,6 +1537,18 @@
         }
       ],
       "available": [
+        {
+          "name": "Cherry Ice / Red Bull / Lemon Lime",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Cola Ice / Watermelon Ice / Mr Blue",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
         {
           "name": "Love 66 / Strawberry Kiwi / Blue Razz Ice",
           "shops": [
@@ -1283,7 +1573,9 @@
         "hype-smoke": [
           "Love 66 / Strawberry Kiwi / Blue Razz Ice",
           "Strawberry Banana / Lemon Lime / Mixed Fruit",
-          "Strawberry Vanilla Cola / Cherry Cola / Grape Berry"
+          "Cola Ice / Watermelon Ice / Mr Blue",
+          "Strawberry Vanilla Cola / Cherry Cola / Grape Berry",
+          "Cherry Ice / Red Bull / Lemon Lime"
         ]
       }
     },
@@ -1309,7 +1601,25 @@
           ]
         },
         {
+          "name": "Blueberry Ice Cream",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Blueberry Mint",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Breezy Lemon Berry",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Cherry Peach Lemonade",
           "shops": [
             "hype-smoke"
           ]
@@ -1351,6 +1661,12 @@
           ]
         },
         {
+          "name": "Frozen Grape",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Grape Berry",
           "shops": [
             "hype-smoke"
@@ -1381,6 +1697,12 @@
           ]
         },
         {
+          "name": "Green Apple",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Honey Peach",
           "shops": [
             "hype-smoke"
@@ -1405,6 +1727,12 @@
           ]
         },
         {
+          "name": "Lemon Mojito",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Lime Apple Mint",
           "shops": [
             "hype-smoke"
@@ -1418,6 +1746,12 @@
         },
         {
           "name": "Lush Ice",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Mixed Berries",
           "shops": [
             "hype-smoke"
           ]
@@ -1447,6 +1781,12 @@
           ]
         },
         {
+          "name": "Pink Lemon Cocktail",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
           "name": "Prime Strawberry",
           "shops": [
             "hype-smoke"
@@ -1466,6 +1806,12 @@
         },
         {
           "name": "Sangria",
+          "shops": [
+            "hype-smoke"
+          ]
+        },
+        {
+          "name": "Sea salt Lemonade",
           "shops": [
             "hype-smoke"
           ]
@@ -1512,6 +1858,7 @@
         "hype-smoke": [
           "Aloe Blackcurrant",
           "Black Dragon Ice",
+          "Blueberry Mint",
           "Breezy Lemon Berry",
           "Cherry Pomegranate Cranberry",
           "Crazy Blueberry",
@@ -1519,18 +1866,22 @@
           "Fanta",
           "Fizzy Cherry",
           "Forest Berries",
+          "Frozen Grape",
           "Grape Berry",
           "Grape Mint",
           "Grape Raspberry",
           "Grape Slush",
           "Grapefruit Refresher",
+          "Green Apple",
           "Honey Peach",
           "Iced Peach Melon",
           "Jager Red Energy",
           "Kiwi Passion Fruit Guava",
+          "Lemon Mojito",
           "Lime Apple Mint",
           "Love66",
           "Lush Ice",
+          "Mixed Berries",
           "Mr. Blue",
           "Orange Dragon",
           "Peach Guava",
@@ -1544,7 +1895,11 @@
           "Strawmelon Ice",
           "Sunset Lime",
           "Tropical Citrus Fizz",
-          "Valencia Orange"
+          "Valencia Orange",
+          "Cherry Peach Lemonade",
+          "Blueberry Ice Cream",
+          "Sea salt Lemonade",
+          "Pink Lemon Cocktail"
         ]
       }
     },
