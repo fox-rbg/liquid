@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:01:04.644824+00:00",
+  "updated_at": "2026-12-14T20:37:06.032192+00:00",
   "products": {
     "fumot": {
       "name": "Liquid Fumot 30ml 20mg",
@@ -11,7 +11,7 @@
       ],
       "available": [
         {
-          "name": "Strawberry Banana",
+          "name": "Liquid Fumot 30ml 20mg",
           "shops": [
             "hype-smoke"
           ]
@@ -19,9 +19,7 @@
       ],
       "unavailable": [],
       "by_shop": {
-        "hype-smoke": [
-          "Strawberry Banana"
-        ]
+        "hype-smoke": []
       }
     },
     "puffy_50": {
@@ -526,12 +524,6 @@
           ]
         },
         {
-          "name": "Pink lemonade soda",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Raspberry lychee",
           "shops": [
             "hype-smoke"
@@ -660,7 +652,6 @@
           "Pineapple colada",
           "Pink grapefruit",
           "Pink lemonade",
-          "Pink lemonade soda",
           "Raspberry lychee",
           "Rhubarb snoow",
           "Sour watermelon gummy",
@@ -714,12 +705,6 @@
           "shops": [
             "hype-smoke"
           ]
-        },
-        {
-          "name": "Watermelon Cherry",
-          "shops": [
-            "hype-smoke"
-          ]
         }
       ],
       "unavailable": [],
@@ -727,8 +712,7 @@
         "hype-smoke": [
           "Coconut Candy",
           "Pistachio Cream",
-          "Strawberry Banana",
-          "Watermelon Cherry"
+          "Strawberry Banana"
         ]
       }
     },
@@ -1126,12 +1110,6 @@
       ],
       "available": [
         {
-          "name": "Flowing Blue",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Flowing Green",
           "shops": [
             "hype-smoke"
@@ -1181,7 +1159,6 @@
           "Rose Red",
           "Purple",
           "Titanium silver",
-          "Flowing Blue",
           "Flowing Green",
           "Flowing Pink",
           "Sky Blue"
