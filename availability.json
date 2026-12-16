@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T20:37:06.032192+00:00",
+  "updated_at": "2026-12-16T16:47:58.543551+00:00",
   "products": {
     "fumot": {
       "name": "Liquid Fumot 30ml 20mg",
@@ -39,12 +39,6 @@
         },
         {
           "name": "Banana cherry",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
-          "name": "Berri kiwi",
           "shops": [
             "hype-smoke"
           ]
@@ -170,12 +164,6 @@
           ]
         },
         {
-          "name": "Tropical Fruits",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Turbo mint",
           "shops": [
             "hype-smoke"
@@ -192,7 +180,6 @@
       "by_shop": {
         "hype-smoke": [
           "Banana cherry",
-          "Berri kiwi",
           "Black grape mint",
           "Blueberry raspberry",
           "Grape Raspberry Black Plum",
@@ -202,7 +189,6 @@
           "Watermelon Bubble gum",
           "Raspberry Watermelon",
           "Cranberry Grape",
-          "Tropical Fruits",
           "Grape Melon",
           "Cherry Ice",
           "Berry Cherry Cocktail",
@@ -1515,12 +1501,6 @@
       ],
       "available": [
         {
-          "name": "Cherry Ice / Red Bull / Lemon Lime",
-          "shops": [
-            "hype-smoke"
-          ]
-        },
-        {
           "name": "Cola Ice / Watermelon Ice / Mr Blue",
           "shops": [
             "hype-smoke"
@@ -1551,8 +1531,7 @@
           "Love 66 / Strawberry Kiwi / Blue Razz Ice",
           "Strawberry Banana / Lemon Lime / Mixed Fruit",
           "Cola Ice / Watermelon Ice / Mr Blue",
-          "Strawberry Vanilla Cola / Cherry Cola / Grape Berry",
-          "Cherry Ice / Red Bull / Lemon Lime"
+          "Strawberry Vanilla Cola / Cherry Cola / Grape Berry"
         ]
       }
     },
